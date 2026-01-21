@@ -6,6 +6,7 @@ import { FranchiseModels } from "@/components/FranchiseModels";
 // import { Calculator } from "@/components/Calculator";
 import { LeadForm } from "@/components/LeadForm";
 import { Footer } from "@/components/Footer";
+import { TheFootprint } from "@/components/TheFootprint";
 
 export default function Home() {
   return (
@@ -13,6 +14,7 @@ export default function Home() {
       <Navbar />
       <Hero />
       <TrustPillars />
+      <TheFootprint />
       <FranchiseModels />
       {/* <WhyPartner /> */}
       {/* <Calculator /> */}
